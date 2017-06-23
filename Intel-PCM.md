@@ -1,2 +1,2 @@
-Infos zu dem Processor Counter Monitor
-https://github.com/opcm/pcm
+An additional tool to turn pcm output into a graph
+https://github.com/TwoLaid/pcm-graph
