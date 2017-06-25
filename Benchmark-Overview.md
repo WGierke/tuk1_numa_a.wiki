@@ -14,6 +14,8 @@ Bonus: more table entries (e.g. 100Mio.)
 
 or
  - Parameter 1: Number of read remote columns (1, 2, 4, 8)
+
+Bonus:
  - Parameter 2: Number of entries in table (1M, 10M, 100M)
 
 ### Random Access (OLTP)
