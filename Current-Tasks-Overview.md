@@ -10,7 +10,7 @@ Ansprechpartner: Robert Schmid
 ## Hash join on two tables
 Ansprechpartner: Lawrence Benson
 
-## Make number of joined values fixed in order to allow better benchmarking
+## Allow for a fixed distinct number of values in smaller table to find a partner in large table
 - set a fixed number of values which occur in both tables, which are to be joined
 
 Ansprechpartner: Niklas Hoffmann
