@@ -1,13 +1,21 @@
-## Table and Col creation und deren Verteilung
-- Methode zur Datengenerierung implementieren (Anforderung: Reproduzierbar)
-- --> On the fly (for the beginning): Params für die Datengenerierung und in Export festhalten
+## Optimizations
+- check if one table is split upon several nodes or if tables are standalone for each node
+--> Furthermore, check if random row access is always exclusively remote or local
+- 100cols for each table
+- Put randomization within while loop to counter caching from google benchmarks
+- more entries for each col, since 1Mil. is too fast
+
+Ansprechpartner: Robert Schmid
+
+## Hash join on two tables
+Ansprechpartner: Lawrence Benson
+
+## Make number of joined values fixed in order to allow better benchmarking
+- set a fixed number of values which occur in both tables, which are to be joined
 
 Ansprechpartner: Niklas Hoffmann
 
-## Mehrere Cols scannen und projecten können
-Ansprechpartner: Lawrence Benson
-
-## Data plotten, konkrete Datenauswertung und Ursache der Resultate / Geforderte Benchmarks
+## Plot data
 Ansprechpartner: Willi Gierke, Robert Stark
 
 ### Local vs Remote
