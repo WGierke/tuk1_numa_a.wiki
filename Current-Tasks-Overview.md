@@ -17,12 +17,3 @@ Ansprechpartner: Niklas Hoffmann
 
 ## Plot data
 Ansprechpartner: Willi Gierke, Robert Stark
-
-### Local vs Remote
-Minimum table setup: 100Cols, 1Mio. Entries
-
-Sequential cols: access 1, 2, 4, 8 cols
-Random rows:     access 10, 100, 1000 rows
-
-Bonus: more table entries
-Keep cache in mind (keep it big enough)
