@@ -31,6 +31,7 @@ Join on 1
  - Parameter 1 - Table 1: 100 columns, Number of entries in table (10M)
  - Parameter 2 - Table 2:  10 columns, Number of entries in table (2k, 20k, 200k, 2M)
  - Parameter 3: Distint values within table corresponding to entries in Table 2 (1k, 10k, 100k, 1M)
+
 --> (1 * 4 = 4 Benchmarks in total)
 
 ### Bonus: More entries (e.g. 100M and 20M)
